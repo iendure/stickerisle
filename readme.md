@@ -1,6 +1,6 @@
-<div align="center">
+<div>
 
-<p align="center"><a href="https://endure.digital/" title="ENDURE Digital Web Portal"><img src="https://raw.githubusercontent.com/iendure/iendure/refs/heads/main/logo.svg" alt="ENDURE Digital" width="240" /></a></p>
+![ENDURE StickerIsle Project](https://github.com/iendure/stickerisle/blob/main/og-image.jpg?raw=true)
 
 # ENDURE StickerIsle (`stickerisle`) v1.3
 
@@ -22,7 +22,9 @@
 
 </div>
 
-![ENDURE StickerIsle Project](https://github.com/iendure/stickerisle/blob/main/og-image.jpg?raw=true)
+---
+
+<p align="center"><a href="https://endure.digital/" title="ENDURE Digital Web Portal"><img src="https://raw.githubusercontent.com/iendure/iendure/refs/heads/main/logo.svg" alt="ENDURE Digital" width="320" /></a></p>
 
 ## Executive Summary & Quick Start {#executive-summary}
 
